@@ -1,0 +1,26 @@
+name: students
+on:
+  push:
+    branches: ['student/**']
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      WHO: ${{ github.event.pull_request.user.login || github.actor }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo apt-get update && sudo apt-get install -y rpm
+      - run: |
+          d="students/$WHO/hashit"
+          if [ ! -d "$d" ]; then echo "No folder $d"; exit 0; fi
+          cd "$d"
+          bash tests/test.sh
+          bash build.sh 0.1.0
+      - uses: actions/upload-artifact@v7
+        with:
+          name: packages
+          path: students/*/hashit/dist/*
