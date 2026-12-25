@@ -2,7 +2,12 @@
 
 # 🚀 Special Topics of Current Interest
 
-### CCST-4205 · BS Cloud Applications Development and Operations · Fall 2026
+### Fall 2026
+
+| Programme | Course code |
+|:---:|:---:|
+| BS Digital Forensics and Cyber Security (DFCS) | DFST-4205 |
+| BS Cloud Applications Development and Operations (CADO) | CCST-4205 |
 
 **Department of Information Technology, FEST, Hamdard University**<br>
 Instructor: **Iqbal Uddin Khan**
@@ -13,7 +18,7 @@ Instructor: **Iqbal Uddin Khan**
 ![Packages](https://img.shields.io/badge/Packages-.deb%20%7C%20.rpm-6f42c1)
 
 [📘 Class Task](tasks/Git_Workflow_Release_Class_Task.pdf) ·
-[📚 Lecture Notes](lectures/CADO_Lecture_Notes.pdf) ·
+[📚 Lecture Notes (CADO)](lectures/CADO_Lecture_Notes.pdf) ·
 [📝 How to Submit](CONTRIBUTING.md) ·
 [⚡ Git Cheat Sheet](resources/git-cheatsheet.md)
 
@@ -23,7 +28,7 @@ Instructor: **Iqbal Uddin Khan**
 
 ## 🎯 Class task: from commit to release
 
-Build **hashit**, a small tool that prints and checks SHA-256 hashes of files. Work on your own branch, publish real Linux packages from your fork and send a pull request.
+This task is for both **DFCS** and **CADO** students. Build **hashit**, a small tool that prints and checks SHA-256 hashes of files. Work on your own branch, publish real Linux packages from your fork and send a pull request.
 
 **You will learn to:**
 
@@ -69,7 +74,7 @@ bash tests/test.sh      # expected: PASS
 | Path | What is inside |
 |---|---|
 | [`tasks/`](tasks/) | 📘 Class task sheet (PDF) |
-| [`lectures/`](lectures/) | 📚 Lecture notes (PDF) |
+| [`lectures/`](lectures/) | 📚 CADO lecture notes (PDF) |
 | [`starter/hashit/`](starter/hashit/) | 🧰 Starting code, test and package recipes |
 | [`students/`](students/) | 👩‍💻 One folder per student |
 | [`resources/`](resources/) | 🔗 Git cheat sheet and reading links |
